@@ -50,3 +50,14 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:{status:1,message:"",item:[{id:1,username:"lsy",role:1},{id:"",username:"",role:""}]}
+
+## 删除用户
+
+### 方法
+DELETE
+### 路径
+/user/{{id}}
+### 返回
+* 返回码:200 成功
+  格式:{status:1,message:""}
+* 返回码:404 用户不存在
