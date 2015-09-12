@@ -29,3 +29,14 @@ password: ""
   格式:{status:1,message:""}
 * 返回码:400 参数错误
 * 返回码:422 用户已存在
+
+## 获取用户
+
+### 方法
+GET
+### 路径
+/user/{{id}}
+### 返回
+* 返回码:200 成功
+  格式:{status:1,message:"",item:{id:1,username:"lsy",role:1}}
+* 返回码:404 用户不存在
