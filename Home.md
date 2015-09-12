@@ -4,11 +4,24 @@
 
 ### 方法
 POST
+### 路径
+/login
 ### 数据
 username: "admin"  
 password: ""
-### 路径
-/login
 ### 返回
 * 返回码:200 成功
 * 返回码:401 用户名或者密码错误
+
+## 创建新用户
+
+### 方法
+POST
+### 路径
+/user
+### 数据
+username: "admin"  
+password: ""
+### 返回
+* 返回码:200 成功
+* 返回码:422 用户已存在
