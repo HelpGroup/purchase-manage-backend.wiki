@@ -5,7 +5,7 @@
 ### 方法
 POST
 ### 数据
-userName: "admin"  
+username: "admin"  
 password: ""
 ### 路径
 /login
