@@ -40,3 +40,13 @@ GET
 * 返回码:200 成功
   格式:{status:1,message:"",item:{id:1,username:"lsy",role:1}}
 * 返回码:404 用户不存在
+
+## 获取用户列表
+
+### 方法
+GET
+### 路径
+/user
+### 返回
+* 返回码:200 成功
+  格式:{status:1,message:"",item:[{id:1,username:"lsy",role:1},{id:"",username:"",role:""}]}
