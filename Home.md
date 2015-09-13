@@ -75,3 +75,30 @@ password: ""
   格式:{status:1,message:""}
 * 返回码:400 参数错误
 * 返回码:404 用户不存在
+
+## 获取菜品大类列表
+
+### 方法
+GET
+### 路径
+/category
+### 返回
+* 返回码:200 成功
+  格式:
+{ "status": 1,
+  "message": null,
+  "result": null,
+  "resultSet": null,
+  "item": [
+    {
+      "id": 1,
+      "name": "蔬菜",
+      "ingredientList": null
+    },
+    {
+      "id": 2,
+      "name": "海产",
+      "ingredientList": null
+    }
+  ]
+}
