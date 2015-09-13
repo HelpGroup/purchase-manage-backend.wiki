@@ -11,7 +11,7 @@ username: "admin"
 password: ""
 ### 返回
 * 返回码:200 成功
-  格式:{status:1,message:""}
+  格式:{"status":1,"message":"","token":""}
 * 返回码:400 参数错误
 * 返回码:401 用户名或者密码错误
 
