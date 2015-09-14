@@ -135,7 +135,7 @@ DELETE
 ### 方法
 POST
 ### 路径
-/user
+/category
 ### 数据
 name: "蔬菜"  
 ### 返回
