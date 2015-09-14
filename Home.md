@@ -38,7 +38,7 @@ GET
 /user/{{id}}
 ### 返回
 * 返回码:200 成功
-  格式:{status:1,message:"",item:{id:1,username:"lsy",role:1}}
+  格式:{status:1,message:"",item:{id:1,username:"lsy",roleId:1}}
 * 返回码:404 用户不存在
 
 ## 获取用户列表
@@ -49,7 +49,7 @@ GET
 /user
 ### 返回
 * 返回码:200 成功
-  格式:{status:1,message:"",item:[{id:1,username:"lsy",role:1},{id:"",username:"",role:""}]}
+  格式:{status:1,message:"",item:[{id:1,username:"lsy",roleId:1},{id:"",username:"",roleId:""}]}
 
 ## 删除用户
 
