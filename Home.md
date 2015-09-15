@@ -207,3 +207,71 @@ PATCH
   格式:修改失败的时候{status:0,message:"修改失败"}
 * 返回码:400 参数错误
 * 返回码:404 菜品不存在
+
+## 获取全部菜品列表
+
+### 方法
+GET
+### 路径
+/ingredient
+### 返回
+* 返回码:200 成功
+  格式:
+{
+  "status": 1,
+  "message": null,
+  "result": null,
+  "resultSet": null,
+  "item": [
+    {
+      "id": 4,
+      "name": "基围虾",
+      "unit": "g",
+      "categoryId": 2,
+      "amount": null
+    },
+    {
+      "id": 5,
+      "name": "牡蛎",
+      "unit": "g",
+      "categoryId": 2,
+      "amount": null
+    }
+  ]
+}
+
+## 获取菜品大类下属菜品的列表
+
+### 方法
+GET
+### 路径
+/category/{id}/ingredients
+### 返回
+* 返回码:200 成功
+  格式:
+{
+  "status": 1,
+  "message": null,
+  "result": null,
+  "resultSet": null,
+  "item": {
+    "id": 2,
+    "name": "海产品",
+    "ingredientList": [
+      {
+        "id": 4,
+        "name": "基围虾",
+        "unit": "g",
+        "categoryId": 2,
+        "amount": null
+      },
+      {
+        "id": 5,
+        "name": "牡蛎",
+        "unit": "g",
+        "categoryId": 2,
+        "amount": null
+      }
+    ]
+  }
+}
