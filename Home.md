@@ -227,15 +227,13 @@ GET
       "id": 4,
       "name": "基围虾",
       "unit": "g",
-      "categoryId": 2,
-      "amount": null
+      "categoryId": 2
     },
     {
       "id": 5,
       "name": "牡蛎",
       "unit": "g",
-      "categoryId": 2,
-      "amount": null
+      "categoryId": 2
     }
   ]
 }
@@ -262,15 +260,13 @@ GET
         "id": 4,
         "name": "基围虾",
         "unit": "g",
-        "categoryId": 2,
-        "amount": null
+        "categoryId": 2
       },
       {
         "id": 5,
         "name": "牡蛎",
         "unit": "g",
-        "categoryId": 2,
-        "amount": null
+        "categoryId": 2
       }
     ]
   }
