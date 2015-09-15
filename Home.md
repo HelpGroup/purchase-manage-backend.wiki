@@ -7,11 +7,24 @@ POST
 ### 路径
 /login
 ### 数据
-username: "admin"  
-password: ""
+username: "lsy"  
+password: "123456"
 ### 返回
 * 返回码:200 成功
-  格式:{"status":1,"message":"","token":""}
+  格式:
+{
+  "status": 1,
+  "message": null,
+  "token": "o2ENqUrV9XaPeoBjiHsc",
+  "result": null,
+  "resultSet": null,
+  "item": {
+    "id": 3,
+    "username": "lsy",
+    "password": null,
+    "roleId": 1
+  }
+}
 * 返回码:400 参数错误
 * 返回码:401 用户名或者密码错误
 
