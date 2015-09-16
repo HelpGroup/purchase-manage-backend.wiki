@@ -288,94 +288,27 @@ GET
   "resultSet": null,
   "item": [
     {
-      "id": null,
-      "name": null,
-      "ingredientList": [
-        {
-          "id": null,
-          "name": null,
-          "unit": null,
-          "categoryId": null,
-          "amount": [
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            },
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            }
-          ]
-        },
-        {
-          "id": null,
-          "name": null,
-          "unit": null,
-          "categoryId": null,
-          "amount": [
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            },
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            }
-          ]
-        }
-      ]
+      "id": 1,
+      "name": "蔬菜",
+      "ingredientList": []
     },
     {
-      "id": null,
-      "name": null,
+      "id": 2,
+      "name": "海产品",
       "ingredientList": [
         {
-          "id": null,
-          "name": null,
-          "unit": null,
-          "categoryId": null,
-          "amount": [
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            },
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            }
-          ]
+          "id": 4,
+          "name": "基围虾",
+          "unit": "g",
+          "categoryId": 2,
+          "amount": 0
         },
         {
-          "id": null,
-          "name": null,
-          "unit": null,
-          "categoryId": null,
-          "amount": [
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            },
-            {
-              "id": null,
-              "ingredientId": null,
-              "userId": null,
-              "amount": 0
-            }
-          ]
+          "id": 5,
+          "name": "牡蛎",
+          "unit": "g",
+          "categoryId": 2,
+          "amount": 0
         }
       ]
     }
