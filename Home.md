@@ -271,3 +271,129 @@ GET
     ]
   }
 }
+
+## 获取用于采购需求录入的菜品列表
+
+### 方法
+GET
+### 路径
+/amount
+### 返回
+* 返回码:200 成功
+  格式:
+{
+  "status": 1,
+  "message": null,
+  "result": null,
+  "resultSet": null,
+  "item": [
+    {
+      "id": null,
+      "name": null,
+      "ingredientList": [
+        {
+          "id": null,
+          "name": null,
+          "unit": null,
+          "categoryId": null,
+          "amount": [
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            },
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": null,
+          "name": null,
+          "unit": null,
+          "categoryId": null,
+          "amount": [
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            },
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": null,
+      "name": null,
+      "ingredientList": [
+        {
+          "id": null,
+          "name": null,
+          "unit": null,
+          "categoryId": null,
+          "amount": [
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            },
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": null,
+          "name": null,
+          "unit": null,
+          "categoryId": null,
+          "amount": [
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            },
+            {
+              "id": null,
+              "ingredientId": null,
+              "userId": null,
+              "amount": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+## 将采购需求录入的结果保存
+
+### 方法
+POST
+### 路径
+/amount
+### 数据
+{
+  "categories":[] //此处只要将获取方法返回的结果中的item的值添加数量后放入
+                  //即此处数据的格式是json数组，且与item的值相同
+}
+### 返回
+* 返回码:200 成功
+  格式:修改成功的时候{status:1,message:""}
+  格式:修改失败的时候{status:0,message:"保存时发生错误"}
