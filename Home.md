@@ -53,7 +53,18 @@ GET
 /user/{{id}}
 ### 返回
 * 返回码:200 成功
-  格式:{status:1,message:"",item:{id:1,username:"lsy",roleId:1}}
+  格式:
+```
+{
+   status:1,
+   message:"",
+   item:{
+      id:1,
+      username:"lsy",
+      roleId:1
+   }
+}
+```
 * 返回码:404 用户不存在
 
 ## 获取用户列表
@@ -64,7 +75,16 @@ GET
 /user
 ### 返回
 * 返回码:200 成功
-  格式:{status:1,message:"",item:[{id:1,username:"lsy",roleId:1},{id:"",username:"",roleId:""}]}
+  格式:
+```
+{
+  status:1,message:"",
+  item:[
+      {id:1,username:"lsy",roleId:1},
+      {id:"",username:"",roleId:""}
+  ]
+}
+```
 
 ## 删除用户
 
@@ -101,6 +121,7 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:
+```
 { "status": 1,
   "message": null,
   "result": null,
@@ -118,6 +139,7 @@ GET
     }
   ]
 }
+```
 
 ## 修改菜品大类名称
 
@@ -168,11 +190,13 @@ POST
 ### 路径
 /ingredient
 ### 数据
+```
 {
   "name": "基围虾",
   "unit": "g",
   "categoryId": "2"
 }
+```
 ### 返回
 * 返回码:200 成功
   格式:成功{status:1,message:""}
@@ -199,10 +223,12 @@ PATCH
 ### 路径
 /ingredient/{{id}}
 ### 数据 
+```
 {
   "name": "牡蛎",
   "unit": ""
 }
+```
 ### 返回
 * 返回码:200 成功
   格式:修改成功的时候{status:1,message:""}
@@ -219,6 +245,7 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:
+```
 {
   "status": 1,
   "message": null,
@@ -239,6 +266,7 @@ GET
     }
   ]
 }
+```
 
 ## 获取菜品大类下属菜品的列表
 
@@ -249,6 +277,7 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:
+```
 {
   "status": 1,
   "message": null,
@@ -273,6 +302,7 @@ GET
     ]
   }
 }
+```
 
 ## 获取用于采购需求录入的菜品列表
 
@@ -283,6 +313,7 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:
+```
 {
   "status": 2,
   "message": "本日已经截单",
@@ -316,6 +347,7 @@ GET
     }
   ]
 }
+```
 * 说明
 返回的json数据最外层的status，1表示未截单，2表示已截单，截单时附带message:"本日已经截单",若status大于2，则为数据错误
 
@@ -326,10 +358,12 @@ POST
 ### 路径
 /amount/branch/today
 ### 数据
+```
 {
   "categories":[] //此处只要将获取方法返回的结果中的item的值添加数量后放入
                   //即此处数据的格式是json数组，且与item的值相同
 }
+```
 ### 返回
 * 返回码:200 成功
   格式:修改成功的时候{status:1,message:""}
@@ -344,6 +378,7 @@ GET
 ### 返回
 * 返回码:200 成功
   格式:
+```
 {
   "status": 2,
   "message": "本日已经截单",
@@ -407,5 +442,6 @@ GET
     ]
   }
 }
+```
 * 说明
 返回的json数据最外层的status，1表示未截单，2表示已截单，截单时附带message:"本日已经截单",若status大于2，则为数据错误
