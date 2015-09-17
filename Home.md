@@ -330,3 +330,78 @@ POST
 * 返回码:200 成功
   格式:修改成功的时候{status:1,message:""}
   格式:修改失败的时候{status:0,message:"保存时发生错误"}
+
+## 获取汇总列表
+
+### 方法
+GET
+### 路径
+/amount/{date}     //date格式:yyyy-mm-dd,例:2015-09-17
+### 返回
+* 返回码:200 成功
+  格式:
+{
+  "status": 2,
+  "message": "本日已经截单",
+  "result": null,
+  "resultSet": null,
+  "item": {
+    "list": [
+      {
+        "id": 1,
+        "name": "蔬菜",
+        "ingredientList": []
+      },
+      {
+        "id": 2,
+        "name": "海产品",
+        "ingredientList": [
+          {
+            "id": 4,
+            "name": "基围虾",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 40,
+            "amounts": [
+              {
+                "id": 12,
+                "ingredientId": 4,
+                "userId": 2,
+                "amount": 30
+              },
+              {
+                "id": 14,
+                "ingredientId": 4,
+                "userId": 3,
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "name": "牡蛎",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 70,
+            "amounts": [
+              {
+                "id": 13,
+                "ingredientId": 5,
+                "userId": 2,
+                "amount": 20
+              },
+              {
+                "id": 15,
+                "ingredientId": 5,
+                "userId": 3,
+                "amount": 50
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+### 说明
+返回的json数据最外层的status，1表示未截单，2表示已截单，截单时附带message:"本日已经截单",若status大于2，则为数据错误
