@@ -277,13 +277,13 @@ GET
 ### 方法
 GET
 ### 路径
-/amount
+/amount/branch/{date}    //date格式:yyyy-mm-dd,例:2015-09-17
 ### 返回
 * 返回码:200 成功
   格式:
 {
-  "status": 1,
-  "message": null,
+  "status": 2,
+  "message": "本日已经截单",
   "result": null,
   "resultSet": null,
   "item": [
@@ -314,13 +314,15 @@ GET
     }
   ]
 }
+* 说明
+返回的json数据最外层的status，1表示未截单，2表示已截单，截单时附带message:"本日已经截单",若status大于2，则为数据错误
 
 ## 将采购需求录入的结果保存
 
 ### 方法
 POST
 ### 路径
-/amount
+/amount/branch/today
 ### 数据
 {
   "categories":[] //此处只要将获取方法返回的结果中的item的值添加数量后放入
@@ -329,14 +331,14 @@ POST
 ### 返回
 * 返回码:200 成功
   格式:修改成功的时候{status:1,message:""}
-  格式:修改失败的时候{status:0,message:"保存时发生错误"}
+  格式:修改失败的时候{status:0,message:""}
 
 ## 获取汇总列表
 
 ### 方法
 GET
 ### 路径
-/amount/{date}     //date格式:yyyy-mm-dd,例:2015-09-17
+/amount/admin/{date}     //date格式:yyyy-mm-dd,例:2015-09-17
 ### 返回
 * 返回码:200 成功
   格式:
