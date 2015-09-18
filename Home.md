@@ -467,3 +467,51 @@ POST
   格式:{"status":"1","message":"截单成功"}
       {"status":"2","message":"本日已经截单"}
 * 返回码:403  表示该日不能操作
+
+## 获取金额输入界面初始数据
+
+### 方法
+GET
+### 路径
+/charge/admin/{date}
+### 返回
+* 返回码:200 成功
+  格式:
+```
+{
+  "status": 1,
+  "message": null,
+  "item": [
+    {
+      "categoryId": 1,
+      "categoryName": "蔬菜",
+      "finances": []
+    },
+    {
+      "categoryId": 2,
+      "categoryName": "海产品",
+      "finances": [
+        {
+          "id": 4,
+          "name": "基围虾",
+          "unit": "g",
+          "categoryId": 2,
+          "needBuy": 50,
+          "actualBuy": 0,
+          "totalCharge": 0
+        },
+        {
+          "id": 5,
+          "name": "牡蛎",
+          "unit": "g",
+          "categoryId": 2,
+          "needBuy": 90,
+          "actualBuy": 0,
+          "totalCharge": 0
+        }
+      ]
+    }
+  ]
+}
+```
+* 返回码:403  没有权限
