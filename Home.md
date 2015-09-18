@@ -495,7 +495,6 @@ GET
           "id": 4,
           "name": "基围虾",
           "unit": "g",
-          "categoryId": 2,
           "needBuy": 50,
           "actualBuy": 0,
           "totalCharge": 0
@@ -504,7 +503,6 @@ GET
           "id": 5,
           "name": "牡蛎",
           "unit": "g",
-          "categoryId": 2,
           "needBuy": 90,
           "actualBuy": 0,
           "totalCharge": 0
