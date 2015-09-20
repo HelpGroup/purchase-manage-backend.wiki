@@ -283,10 +283,7 @@ GET
   "message": null,
   "result": null,
   "resultSet": null,
-  "item": {
-    "id": 2,
-    "name": "海产品",
-    "ingredientList": [
+  "item": [
       {
         "id": 4,
         "name": "基围虾",
@@ -300,7 +297,6 @@ GET
         "categoryId": 2
       }
     ]
-  }
 }
 ```
 
