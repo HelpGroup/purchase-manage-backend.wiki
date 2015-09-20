@@ -188,7 +188,7 @@ name: "蔬菜"
 ### 方法
 POST
 ### 路径
-# /ingredient (这里url要改为/catagory/{{id}}/ingredient)
+/category/{id}/ingredient
 ### 数据
 ```
 {
@@ -209,7 +209,7 @@ POST
 ### 方法
 DELETE
 ### 路径
-# /ingredient/{{id}} (这里url要改为/catagory/{{id}}/ingredient/{{id}})
+/category/{id}/ingredient/{id}
 ### 返回
 * 返回码:200 成功
   格式:{status:1,message:""}
@@ -221,7 +221,7 @@ DELETE
 ### 方法
 PATCH
 ### 路径
-# /ingredient/{{id}} (这里url要改为/catagory/{{id}}/ingredient/{{id}})
+/category/{id}/ingredient/{id}
 ### 数据 
 ```
 {
