@@ -459,9 +459,15 @@ GET
 ## 截单
 
 ### 方法
-POST
+PATCH
 ### 路径
 /status/admin/{date}
+### 参数
+```
+{
+  "lock": true
+}
+```
 ### 返回
 * 返回码:200 成功
   格式:{"status":"1","message":"截单成功"}
