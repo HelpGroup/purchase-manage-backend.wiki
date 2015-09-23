@@ -278,37 +278,58 @@ GET
   格式:
 ```
 {
-  "status": 2,
-  "message": "本日已经截单",
-  "result": null,
-  "resultSet": null,
-  "item": [
-    {
-      "id": 1,
-      "name": "蔬菜",
-      "ingredientList": []
-    },
-    {
-      "id": 2,
-      "name": "海产品",
-      "ingredientList": [
-        {
-          "id": 4,
-          "name": "基围虾",
-          "unit": "g",
-          "categoryId": 2,
-          "amount": 0
-        },
-        {
-          "id": 5,
-          "name": "牡蛎",
-          "unit": "g",
-          "categoryId": 2,
-          "amount": 0
-        }
-      ]
-    }
-  ]
+  "status": 1,
+  "message": null,
+  "item": {
+    "lock": false,
+    "categories": [
+      {
+        "id": 2,
+        "name": "海产品",
+        "ingredientList": [
+          {
+            "id": 4,
+            "name": "基围虾",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 30
+          },
+          {
+            "id": 5,
+            "name": "牡蛎",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 20
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "熟食类",
+        "ingredientList": []
+      },
+      {
+        "id": 7,
+        "name": "肉类",
+        "ingredientList": [
+          {
+            "id": 6,
+            "name": "猪肉",
+            "unit": "g",
+            "categoryId": 7,
+            "amount": 0
+          },
+          {
+            "id": 21,
+            "name": "测试品种2",
+            "unit": "k",
+            "categoryId": 7,
+            "amount": 0
+          }
+        ]
+      }
+    ]
+  }
 }
 ```
 * 说明
