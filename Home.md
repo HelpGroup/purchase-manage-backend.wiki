@@ -345,10 +345,9 @@ GET
 {
   "status": 2,
   "message": "本日已经截单",
-  "result": null,
-  "resultSet": null,
   "item": {
-    "list": [
+    "lock": false
+    "categories": [
       {
         "id": 1,
         "name": "蔬菜",
