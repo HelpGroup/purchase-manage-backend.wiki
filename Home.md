@@ -444,7 +444,7 @@ GET
 ### 方法
 PATCH
 ### 路径
-/status/admin/{date}
+/amount/admin/{date}
 ### 参数
 ```
 {
@@ -470,38 +470,43 @@ GET
 {
   "status": 1,
   "message": null,
-  "item": [
-    {
-      "categoryId": 1,
-      "categoryName": "蔬菜",
-      "finances": []
-    },
-    {
-      "categoryId": 2,
-      "categoryName": "海产品",
-      "finances": [
-        {
-          "id": 4,
-          "name": "基围虾",
-          "unit": "g",
-          "needBuy": 50,
-          "actualBuy": 0,
-          "totalCharge": 0
-        },
-        {
-          "id": 5,
-          "name": "牡蛎",
-          "unit": "g",
-          "needBuy": 90,
-          "actualBuy": 0,
-          "totalCharge": 0
-        }
-      ]
-    }
-  ]
+  "item": {
+     "status": 1,
+     "message": null,
+     "chargeList":[
+       {
+         "categoryId": 1,
+         "categoryName": "蔬菜",
+         "finances": []
+       },
+       {
+         "categoryId": 2,
+         "categoryName": "海产品",
+         "finances": [
+           {
+             "id": 4,
+             "name": "基围虾",
+             "unit": "g",
+             "needBuy": 50,
+             "actualBuy": 0,
+             "totalCharge": 0
+           },
+           {
+             "id": 5,
+             "name": "牡蛎",
+             "unit": "g",
+             "needBuy": 90,
+             "actualBuy": 0,
+             "totalCharge": 0
+           }
+         ]
+       }
+     ]
+  }
 }
 ```
 * 返回码:403  没有权限
+* 说明 1表示正常可录入，2表示为截单，3表示已经录入完成
 
 ## 录入金额
 
@@ -509,6 +514,38 @@ GET
 POST
 ### 路径
 /charge/admin/{date}
+### 数据
+```
+"financeList":[
+       {
+         "categoryId": 1,
+         "categoryName": "蔬菜",
+         "finances": []
+       },
+       {
+         "categoryId": 2,
+         "categoryName": "海产品",
+         "finances": [
+           {
+             "id": 4,
+             "name": "基围虾",
+             "unit": "g",
+             "needBuy": 50,
+             "actualBuy": 0,
+             "totalCharge": 0
+           },
+           {
+             "id": 5,
+             "name": "牡蛎",
+             "unit": "g",
+             "needBuy": 90,
+             "actualBuy": 0,
+             "totalCharge": 0
+           }
+         ]
+       }
+     ]
+```
 ### 返回
 * 返回码 200 成功
   格式:{"status":"1","message":""}
