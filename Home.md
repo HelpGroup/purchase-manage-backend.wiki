@@ -521,3 +521,12 @@ GET
 /amount/{date}/csv
 ### 返回
 csv文件
+
+## 金额csv
+
+### 方法
+GET
+### 路径
+/charge/admin/{date}/csv
+### 返回
+csv文件
