@@ -511,12 +511,12 @@ GET
 ## 录入金额
 
 ### 方法
-POST
+PATCH
 ### 路径
 /charge/admin/{date}
 ### 数据
 ```
-"financeList":[
+"chargeList":[
        {
          "categoryId": 1,
          "categoryName": "蔬菜",
