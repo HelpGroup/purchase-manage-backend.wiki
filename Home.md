@@ -512,3 +512,12 @@ POST
 ### 返回
 * 返回码 200 成功
   格式:{"status":"1","message":""}
+
+## 汇总csv
+
+### 方法
+GET
+### 路径
+/amount/{date}/csv
+### 返回
+csv文件
