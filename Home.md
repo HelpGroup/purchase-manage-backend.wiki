@@ -338,9 +338,9 @@ GET
 ## 将采购需求录入的结果保存
 
 ### 方法
-POST
+PUT
 ### 路径
-/amount/branch/today
+/amount/branch/{date}
 ### 数据
 ```
 {
