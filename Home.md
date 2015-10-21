@@ -468,42 +468,76 @@ GET
   格式:
 ```
 {
-  "status": 1,
-  "message": null,
+  "status": 2,
+  "message": "本日已经截单",
   "item": {
-     "status": 1,
-     "message": null,
-     "chargeList":[
-       {
-         "categoryId": 1,
-         "categoryName": "蔬菜",
-         "finances": []
-       },
-       {
-         "categoryId": 2,
-         "categoryName": "海产品",
-         "finances": [
-           {
-             "id": 4,
-             "name": "基围虾",
-             "unit": "g",
-             "needBuy": 50,
-             "actualBuy": 0,
-             "totalCharge": 0
-           },
-           {
-             "id": 5,
-             "name": "牡蛎",
-             "unit": "g",
-             "needBuy": 90,
-             "actualBuy": 0,
-             "totalCharge": 0
-           }
-         ]
-       }
-     ]
+    "lock": false
+    "categories": [
+      {
+        "id": 1,
+        "name": "蔬菜",
+        "ingredientList": []
+      },
+      {
+        "id": 2,
+        "name": "海产品",
+        "ingredientList": [
+          {
+            "id": 4,
+            "name": "基围虾",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 40,
+            "amounts": [
+              {
+                "id": 12,
+                "ingredientId": 4,
+                "userId": 2,
+                "amount": 30,
+                "actualBuy": 0,
+                "totalCharge": 0
+              },
+              {
+                "id": 14,
+                "ingredientId": 4,
+                "userId": 3,
+                "amount": 10,
+                "actualBuy": 0,
+                "totalCharge": 0
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "name": "牡蛎",
+            "unit": "g",
+            "categoryId": 2,
+            "amount": 70,
+            "amounts": [
+              {
+                "id": 13,
+                "ingredientId": 5,
+                "userId": 2,
+                "amount": 20,
+                "actualBuy": 0,
+                "totalCharge": 0
+              },
+              {
+                "id": 15,
+                "ingredientId": 5,
+                "userId": 3,
+                "amount": 50,
+                "actualBuy": 0,
+                "totalCharge": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
+
 ```
 * 返回码:403  没有权限
 * 说明 1表示正常可录入，2表示为截单，3表示已经录入完成
