@@ -552,8 +552,7 @@ PATCH
 ### 数据
 
 ```
-{
-	"categories": [
+[
 	{
 		"id": 1,
 		"name": "蔬菜",
@@ -563,59 +562,60 @@ PATCH
 		"id": 2,
 		"name": "海产品",
 		"ingredientList": [
-		  {
-		    "id": 4,
-		    "name": "基围虾",
-		    "unit": "g",
-		    "categoryId": 2,
-		    "amount": 40,
-		    "amounts": [
-		      {
-		        "id": 12,
-		        "ingredientId": 4,
-		        "userId": 2,
-		        "amount": 30,
-		        "actualBuy": 0,
-		        "totalCharge": 0
-		      },
-		      {
-		        "id": 14,
-		        "ingredientId": 4,
-		        "userId": 3,
-		        "amount": 10,
-		        "actualBuy": 0,
-		        "totalCharge": 0
-		      }
-		    ]
-		  },
-		  {
-		    "id": 5,
-		    "name": "牡蛎",
-		    "unit": "g",
-		    "categoryId": 2,
-		    "amount": 70,
-		    "amounts": [
-		      {
-		        "id": 13,
-		        "ingredientId": 5,
-		        "userId": 2,
-		        "amount": 20,
-		        "actualBuy": 0,
-		        "totalCharge": 0
-		      },
-		      {
-		        "id": 15,
-		        "ingredientId": 5,
-		        "userId": 3,
-		        "amount": 50,
-		        "actualBuy": 0,
-		        "totalCharge": 0
-		      }
-		    ]
-		  }
+			{
+				"id": 4,
+				"name": "基围虾",
+				"unit": "g",
+				"categoryId": 2,
+				"amount": 40,
+				"amounts": [
+				  {
+				    "id": 12,
+				    "ingredientId": 4,
+				    "userId": 2,
+				    "amount": 30,
+				    "actualBuy": 0,
+				    "totalCharge": 0
+				  },
+				  {
+				    "id": 14,
+				    "ingredientId": 4,
+				    "userId": 3,
+				    "amount": 10,
+				    "actualBuy": 0,
+				    "totalCharge": 0
+				  }
+				]
+			},
+			{
+				"id": 5,
+				"name": "牡蛎",
+				"unit": "g",
+				"categoryId": 2,
+				"amount": 70,
+				"amounts": [
+					{
+						"id": 13,
+						"ingredientId": 5,
+						"userId": 2,
+						"amount": 20,
+						"actualBuy": 0,
+						"totalCharge": 0
+					},
+					{
+						"id": 15,
+						"ingredientId": 5,
+						"userId": 3,
+						"amount": 50,
+						"actualBuy": 0,
+						"totalCharge": 0
+					}
+				]
+			}
 		]
 	}
-}
+]
+
 ```
 ### 返回
 * 返回码 200 成功
