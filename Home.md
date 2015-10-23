@@ -367,7 +367,10 @@ GET
   "status": 2,
   "message": "本日已经截单",
   "item": {
-    "lock": false
+    "lock": false,
+    "users": [{
+      "username": "lxc"
+    }],
     "categories": [
       {
         "id": 1,
@@ -472,7 +475,10 @@ GET
   "status": 2,
   "message": "本日已经截单",
   "item": {
-    "lock": false
+    "lock": false,
+    "users": [{
+      "username": "lxc"
+    }],
     "categories": [
       {
         "id": 1,
